@@ -1,6 +1,6 @@
 {
   "name": "@actionreactionlab/calculator",
-  "version": "17.0.0",
+  "version": "19.0.0",
   "description": "A tiny calculator.",
   "main": "index.js",
   "bin": {
